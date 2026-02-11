@@ -60,24 +60,39 @@ npm install
 
 ## 🚀 Inicio Rápido
 
-### Modo desarrollador
-
-```bash
-npm run dev
-```
-
-El servidor de desarrollo iniciará en `http://localhost:3000`
-
 ### Build para producción
 
 ```bash
 npm run build
 ```
 
-## 🎨 Componentes Incluidos
+### Modo desarrollador
 
-### Navigation.vue
-Sistema de navegación simple con links a páginas
+#### Instalación de dependencias
+
+```bash
+npm install
+```
+
+#### Arranque del proyecto
+
+##### **Opción A: Usando VS Code Tasks**
+- Presiona `Ctrl+Shift+B` (o `Cmd+Shift+B` en Mac)
+- Selecciona "Nuxt Dev Server"
+- El servidor iniciará en `http://localhost:3000`
+
+##### **Opción B: Usando la terminal**
+```bash
+npm run dev
+```
+
+##### **Opción C: Usando Docker**
+Para ello tienes que tener la ultima versión de Docker disponible.
+```bash
+docker compose --build up -d
+```
+
+El servidor de desarrollo iniciará en `http://localhost:3000`
 
 ## 📚 Recursos Útiles
 
@@ -96,9 +111,9 @@ Libre para uso personal y comercial.
 
 ---
 
-¡Disfruta del proyecto con Vue.js, Nuxt y Pinia! 🚀
-
 # bun
 ```bash
 bun run build
 ```
+
+¡Disfruta del proyecto con Vue.js, Nuxt y Pinia! 🚀
