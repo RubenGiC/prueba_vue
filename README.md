@@ -99,5 +99,6 @@ Libre para uso personal y comercial.
 ¡Disfruta del proyecto con Vue.js, Nuxt y Pinia! 🚀
 
 # bun
+```bash
 bun run build
 ```
