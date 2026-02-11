@@ -1,0 +1,46 @@
+nav {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  align-items: center;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.auth-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.user-email {
+  color: rgba(255,255,255,0.9);
+  font-size: 0.95rem;
+  margin-right: 0.5rem;
+  background: rgba(0,0,0,0.15);
+  padding: 0.25rem 0.5rem;
+  border-radius: 6px;
+}
+
+.nav-link {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.nav-link.logout {
+  background: #ef4444;
+  color: white;
+  border: none;
+}
